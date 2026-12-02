@@ -1,3 +1,5 @@
+# taxi-price-predictor
+Taxi fare prediction using regression models in Python
 # Taxi Fare Prediction
 
 ## Project Overview
